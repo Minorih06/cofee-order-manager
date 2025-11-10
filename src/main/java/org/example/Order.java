@@ -29,6 +29,7 @@ public class Order {
     @Override
     public String toString() {
         return """
+                
                 Order:
                 orderId = %s,
                 email = '%s',
@@ -36,9 +37,7 @@ public class Order {
                 cupSize = %s,
                 price = %f,
                 orderTime = '%s',
-                orderStatus = %s
-                
-                """
+                orderStatus = %s"""
                 .formatted(orderId, email, drink, cupSize,((double) price) / 1000, orderTime, orderStatus);
     }
 }

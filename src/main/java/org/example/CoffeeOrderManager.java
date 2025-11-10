@@ -33,11 +33,11 @@ public class CoffeeOrderManager {
     }
 
     public List<Drinks> getTopDrinksToday() {
-        List<Drinks> drinksTopList = new ArrayList<>();
+        List<Drinks> topFiveDrinksList = new ArrayList<>();
 
         Map<Drinks, Long> countDrinks = ordersByDateTime.values().stream()
                 .collect(Collectors.groupingBy(Order::getDrink, Collectors.counting()));
 
-        return drinksTopList;
+        return topFiveDrinksList;
     }
 }
